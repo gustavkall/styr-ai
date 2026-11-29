@@ -1,5 +1,5 @@
 # Memory Integrity Report
-*2026-11-22T10:40:26.327Z*
+*2026-11-29T11:27:11.075Z*
 
 ## Sammanfattning
 - HIGH: 11
@@ -22,11 +22,11 @@
   → *Skapa governance/architecture_changelog.md*
 - **[HIGH]** Saknad fil: project_memory/cross_project_learnings.md
   → *Skapa project_memory/cross_project_learnings.md*
-- **[MEDIUM]** session_handoff.md ej uppdaterad på 230 dagar
+- **[MEDIUM]** session_handoff.md ej uppdaterad på 237 dagar
   → *Kör session close*
 
 ## ⚠️ savage-roar-music
-- **[MEDIUM]** session_handoff.md ej uppdaterad på 244 dagar
+- **[MEDIUM]** session_handoff.md ej uppdaterad på 251 dagar
   → *Kör session close*
 
 ## ⚠️ tradesys1337
@@ -36,9 +36,9 @@
   → *Skapa state/work_queue.md*
 - **[HIGH]** Saknad fil: project_memory/project_context.md
   → *Skapa project_memory/project_context.md*
-- **[MEDIUM]** session_handoff.md ej uppdaterad på 230 dagar
+- **[MEDIUM]** session_handoff.md ej uppdaterad på 237 dagar
   → *Kör session close*
 
 ## ⚠️ adminassistent
-- **[MEDIUM]** session_handoff.md ej uppdaterad på 235 dagar
+- **[MEDIUM]** session_handoff.md ej uppdaterad på 242 dagar
   → *Kör session close*
